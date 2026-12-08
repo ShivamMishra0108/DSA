@@ -38,33 +38,33 @@
 //        System.out.println(res);
 //
 //
-////        int i=0;
-////        int j=0;
-////        int k=0;
-////        int l=0;
-////        for( i=0; i<n; i++) {
-////            for ( j=0; j<n; j++) {
-////                for ( k=0; k<n; k++) {
-////                    for (l=0; l<n; l++) {
-////                        if (nums[i] + nums[l] + nums[j] + nums[k] == target
-////                            && nums[i] != nums[j] &&  nums[j] != nums[k] &&
-////                                nums[k] != nums[l] && nums[l] != nums[i]
-////                        ) {
-////                            p = nums[i];
-////                             q = nums[j];
-////                             r = nums[k];
-////                             s = nums[l];
-////
-////                            break;
-////                        }
-////                    }
-////                }
-////            }
-////        }
-////        System.out.println(p);
-////        System.out.println(q);
-////        System.out.println(r);
-////        System.out.println(s);
+//        int i=0;
+//        int j=0;
+//        int k=0;
+//        int l=0;
+//        for( i=0; i<n; i++) {
+//            for ( j=0; j<n; j++) {
+//                for ( k=0; k<n; k++) {
+//                    for (l=0; l<n; l++) {
+//                        if (nums[i] + nums[l] + nums[j] + nums[k] == target
+//                            && nums[i] != nums[j] &&  nums[j] != nums[k] &&
+//                                nums[k] != nums[l] && nums[l] != nums[i]
+//                        ) {
+//                            p = nums[i];
+//                             q = nums[j];
+//                             r = nums[k];
+//                             s = nums[l];
+//
+//                            break;
+//                        }
+//                    }
+//                }
+//            }
+//        }
+//        System.out.println(p);
+//        System.out.println(q);
+//        System.out.println(r);
+//        System.out.println(s);
 //
 //    }
 //}
