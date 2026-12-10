@@ -1,4 +1,4 @@
-package DP_Tabulation;
+package DP_String;
 
 public class PrintLCS {
     static void main() {
